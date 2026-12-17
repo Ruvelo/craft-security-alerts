@@ -12,11 +12,10 @@ Thanks for helping! Bug reports, false positives, docs fixes and features are al
 
 You need PHP 8.2+ and Composer. The unit tests need no database and no Craft install: Craft comes in as a dev dependency, and the tests mock everything else.
 
-Scanning, sources, matching and comparing are in the shared core, [`ruvelo/security-advisories`](https://github.com/Ruvelo/security-advisories); a wrong or missing finding is usually fixed there. Until the core is on Packagist, point Composer at GitHub first, and don't commit that to `composer.json`:
+Scanning, sources, matching and comparing are in the shared core, [`ruvelo/security-advisories`](https://github.com/Ruvelo/security-advisories); a wrong or missing finding is usually fixed there.
 
 ```bash
 git clone https://github.com/<you>/craft-security-alerts && cd craft-security-alerts
-composer config repositories.core vcs https://github.com/Ruvelo/security-advisories
 composer install
 composer check
 ```
