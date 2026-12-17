@@ -228,7 +228,7 @@ Yes: `--dry-run --json --fail-on=exploited`.
 
 ## Contributing
 
-Pull requests are welcome. Clone, `composer install` (until [`ruvelo/security-advisories`](https://github.com/Ruvelo/security-advisories) is on Packagist, first run `composer config repositories.core vcs https://github.com/Ruvelo/security-advisories`, and don't commit that), then `composer check` runs the code style, PHPStan level 8 and the unit tests, as CI does. You don't need a database for that. CI additionally installs the plugin into a real Craft project. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [changelog](CHANGELOG.md).
+Pull requests are welcome. Clone, `composer install`, then `composer check` runs the code style, PHPStan level 8 and the unit tests, as CI does. You don't need a database for that. CI additionally installs the plugin into a real Craft project. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [changelog](CHANGELOG.md).
 
 ## Credits
 
